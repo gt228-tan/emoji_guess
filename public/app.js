@@ -1,11 +1,4 @@
-const RENDER_BACKEND_URL = 'https://guess-the-emoji-a2ll.onrender.com';
-const isLocalOrRender =
-  window.location.hostname === 'localhost' ||
-  window.location.hostname === '127.0.0.1' ||
-  window.location.hostname.endsWith('.onrender.com');
-const API_BASE = isLocalOrRender ? '' : RENDER_BACKEND_URL;
-
-const socket = io(API_BASE || undefined);
+const socket = io();
 
 const state = {
   myId: null,
@@ -106,7 +99,7 @@ function getTeamForPlayer(teams, playerId) {
 
 async function loadCategories() {
   try {
-    const res = await fetch(`${API_BASE}/api/categories`);
+    const res = await fetch('/api/categories');
     const data = await res.json();
     for (const cat of data.categories || []) {
       const opt = document.createElement('option');
