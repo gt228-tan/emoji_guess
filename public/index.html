@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emoji Party — Multiplayer Party Game</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❓</text></svg>" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-emoji">❓</span>
+        <span class="brand-title">Guess the Emoji</span>
+      </div>
+      <div id="topbar-room" class="topbar-room hidden">
+        <span class="room-label">Room</span>
+        <button id="copy-room-btn" class="room-code-btn" title="Copy room code">
+          <span id="topbar-room-code">-----</span>
+          <span class="copy-icon">📋</span>
+        </button>
+        <button id="btn-leave-lobby" class="btn btn-ghost btn-sm" title="Leave lobby and return to home">Leave</button>
+      </div>
+    </header>
+
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+    <!-- 1. HOME VIEW -->
+    <main id="view-home" class="view active">
+      <section class="hero">
+        <h1>One Lobby. Endless Games.</h1>
+        <p class="subtitle">Create a private room, invite friends with a code, and decode emoji clues together in real
+          time.</p>
+      </section>
+
+      <div class="home-grid">
+        <form id="create-lobby-form" class="card">
+          <h2>Create Lobby</h2>
+          <p class="muted">Start a new room as the host.</p>
+          <label class="field">
+            <span>Display Name</span>
+            <input id="create-name" type="text" maxlength="24" placeholder="e.g. GT Edits" required />
+          </label>
+          <button type="submit" class="btn btn-primary btn-full">Create Lobby</button>
+        </form>
+
+        <form id="join-lobby-form" class="card">
+          <h2>Join Lobby</h2>
+          <p class="muted">Enter a friend's 5-character room code.</p>
+          <label class="field">
+            <span>Room Code</span>
+            <input id="join-code" type="text" maxlength="5" placeholder="e.g. GT28X" style="text-transform: uppercase;"
+              required />
+          </label>
+          <label class="field">
+            <span>Display Name</span>
+            <input id="join-name" type="text" maxlength="24" placeholder="e.g. Rahul" required />
+          </label>
+          <button type="submit" class="btn btn-secondary btn-full">Join Lobby</button>
+        </form>
+      </div>
+    </main>
+
+    <!-- 2. LOBBY VIEW -->
+    <main id="view-lobby" class="view">
+      <div class="lobby-grid">
+        <section class="card players-card">
+          <div class="card-header">
+            <h2>Players <span id="player-count" class="badge">0</span></h2>
+            <button id="ready-btn" class="btn btn-secondary btn-sm">Ready</button>
+          </div>
+          <ul id="player-list" class="player-list"></ul>
+        </section>
+
+        <section class="card settings-card">
+          <div class="card-header">
+            <h2>Game Setup</h2>
+            <span id="host-only-note" class="badge badge-muted hidden">Host controls</span>
+          </div>
+
+          <div class="settings-form">
+            <label class="field">
+              <span>Game</span>
+              <select id="setting-game" disabled>
+                <option value="emoji-decoder">Emoji Decoder</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Category</span>
+              <select id="setting-category">
+                <option value="all">All Categories (Random Mix)</option>
+              </select>
+            </label>
+
+            <div class="field-row">
+              <label class="field">
+                <span>Questions</span>
+                <input id="setting-count" type="number" min="3" max="50" value="10" />
+              </label>
+
+              <label class="field">
+                <span>Seconds / Round</span>
+                <input id="setting-duration" type="number" min="10" max="60" value="20" />
+              </label>
+            </div>
+
+            <label class="toggle-field">
+              <input id="setting-teams" type="checkbox" checked />
+              <span>Team Mode (Team Blue vs Team Red)</span>
+            </label>
+
+            <button id="start-game-btn" class="btn btn-primary btn-full hidden">Start Game</button>
+            <p id="waiting-host-msg" class="muted center-text hidden">Waiting for host to start the game...</p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- 3. GAME VIEW -->
+    <main id="view-game" class="view">
+      <div class="game-hud">
+        <div class="hud-pill">Round <strong id="hud-round">1 / 10</strong></div>
+        <div class="timer-wrap">
+          <div class="timer-bar-bg">
+            <div id="timer-bar-fill" class="timer-bar-fill"></div>
+          </div>
+          <span id="hud-timer" class="hud-timer">20s</span>
+        </div>
+        <div id="hud-my-team" class="hud-pill hidden"></div>
+        <button id="btn-ingame-back-lobby" class="btn btn-ghost btn-sm hidden">Return to Lobby</button>
+      </div>
+
+      <div class="game-layout">
+        <section class="card stage-card">
+          <div class="clue-meta">
+            <span id="clue-category" class="badge badge-accent">Category</span>
+            <span id="clue-industry" class="badge badge-industry hidden">Industry</span>
+            <span id="clue-points" class="badge badge-muted">+10 pts</span>
+          </div>
+
+          <div id="clue-emoji" class="emoji-stage">🎬🍿</div>
+
+          <form id="answer-form" class="answer-form">
+            <input id="answer-input" type="text" autocomplete="off" placeholder="Type your guess..." required />
+            <button type="submit" id="answer-submit-btn" class="btn btn-primary">Guess</button>
+          </form>
+
+          <p id="answer-feedback" class="answer-feedback"></p>
+          <div id="spelling-suggestions" class="spelling-suggestions hidden"></div>
+
+          <div id="round-solvers" class="round-solvers"></div>
+
+          <!-- Round End Overlay -->
+          <div id="round-overlay" class="round-overlay hidden">
+            <div class="round-overlay-card">
+              <p class="muted">Correct Answer</p>
+              <h2 id="reveal-answer">—</h2>
+              <div id="reveal-winners" class="reveal-winners"></div>
+              <p class="muted next-round-note">Next round starting soon...</p>
+            </div>
+          </div>
+        </section>
+
+        <aside class="card scoreboard-card">
+          <h3>Scoreboard</h3>
+          <div id="team-scores" class="team-scores hidden">
+            <div class="team-box team-blue">
+              <span>Team Blue</span>
+              <strong id="score-blue">0</strong>
+            </div>
+            <div class="team-box team-red">
+              <span>Team Red</span>
+              <strong id="score-red">0</strong>
+            </div>
+          </div>
+          <ul id="live-player-scores" class="score-list"></ul>
+        </aside>
+      </div>
+    </main>
+
+    <!-- 4. GAME OVER / LEADERBOARD VIEW -->
+    <main id="view-gameover" class="view">
+      <section class="card gameover-card">
+        <div class="winner-banner">
+          <span class="trophy">🏆</span>
+          <h1 id="winner-title">Winner!</h1>
+          <p id="winner-subtitle" class="muted">Final Standings</p>
+        </div>
+
+        <div id="final-teams" class="final-teams hidden"></div>
+
+        <ul id="final-leaderboard" class="leaderboard-list"></ul>
+
+        <div id="host-postgame-actions" class="postgame-actions hidden">
+          <button id="btn-new-game" class="btn btn-primary">New Game (Shuffle Teams)</button>
+          <button id="btn-rematch" class="btn btn-secondary">Rematch (Same Teams)</button>
+          <button id="btn-back-lobby" class="btn btn-ghost">Back to Lobby</button>
+        </div>
+        <p id="guest-postgame-msg" class="muted center-text hidden">
+          Waiting for the host to start a New Game, Rematch, or return to Lobby...
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+
+</html>

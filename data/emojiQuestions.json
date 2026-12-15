@@ -1,0 +1,1254 @@
+{
+  "categories": [
+    {
+      "id": "sports",
+      "name": "Sports",
+      "questions": [
+        {
+          "id": 1,
+          "emoji": "⚽🥅",
+          "answer": "Football",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 2,
+          "emoji": "🏏🇮🇳",
+          "answer": "Indian Cricket",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 3,
+          "emoji": "🏀⛹️",
+          "answer": "Basketball",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 4,
+          "emoji": "🎾🏆",
+          "answer": "Tennis",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 5,
+          "emoji": "🏎️🏁",
+          "answer": "Formula 1",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 6,
+          "emoji": "🏸🏸",
+          "answer": "Badminton",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 7,
+          "emoji": "🏊‍♂️🏅",
+          "answer": "Swimming",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 8,
+          "emoji": "🥊👊",
+          "answer": "Boxing",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 9,
+          "emoji": "🏐🤾",
+          "answer": "Volleyball",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 10,
+          "emoji": "🏌️‍♂️⛳",
+          "answer": "Golf",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 11,
+          "emoji": "🚴‍♂️🏁",
+          "answer": "Cycling",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 12,
+          "emoji": "🏓🏓",
+          "answer": "Table Tennis",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 13,
+          "emoji": "🤼‍♂️🏆",
+          "answer": "Wrestling",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 14,
+          "emoji": "🧗‍♂️⛰️",
+          "answer": "Rock Climbing",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 15,
+          "emoji": "🏹🎯",
+          "answer": "Archery",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 16,
+          "emoji": "🏒🥅",
+          "answer": "Ice Hockey",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 17,
+          "emoji": "🏇🐎",
+          "answer": "Horse Racing",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 18,
+          "emoji": "🏃‍♂️🥇",
+          "answer": "Marathon",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 19,
+          "emoji": "🏏🔥",
+          "answer": "T20 Cricket",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 20,
+          "emoji": "🥋👊",
+          "answer": "Karate",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 21,
+          "emoji": "🏁🚗",
+          "answer": "Car Racing",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 22,
+          "emoji": "🏄‍♂️🌊",
+          "answer": "Surfing",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 23,
+          "emoji": "⛸️❄️",
+          "answer": "Ice Skating",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 24,
+          "emoji": "🏆⚽🌍",
+          "answer": "FIFA World Cup",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 25,
+          "emoji": "🏏🦁",
+          "answer": "Chennai Super Kings",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 26,
+          "emoji": "🏏🔴",
+          "answer": "Royal Challengers Bengaluru",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 27,
+          "emoji": "🏎️🔴🐂",
+          "answer": "Red Bull Racing",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 28,
+          "emoji": "🏎️🐎🔴",
+          "answer": "Ferrari",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 29,
+          "emoji": "🏀🇺🇸",
+          "answer": "NBA",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 30,
+          "emoji": "🏅🌍",
+          "answer": "Olympics",
+          "difficulty": "easy",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "name": "Movies",
+      "questions": [
+        {
+          "id": 1,
+          "emoji": "🚂❤️👫",
+          "answer": "Dilwale Dulhania Le Jayenge",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Bollywood"
+        },
+        {
+          "id": 2,
+          "emoji": "👽🤝🇮🇳",
+          "answer": "Koi... Mil Gaya",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Bollywood"
+        },
+        {
+          "id": 3,
+          "emoji": "🤼‍♂️👨‍👧🥇",
+          "answer": "Dangal",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Bollywood"
+        },
+        {
+          "id": 4,
+          "emoji": "👨‍🎓👨‍🎓👨‍🎓",
+          "answer": "3 Idiots",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Bollywood"
+        },
+        {
+          "id": 5,
+          "emoji": "🏏🇮🇳🏆",
+          "answer": "Lagaan",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Bollywood"
+        },
+        {
+          "id": 6,
+          "emoji": "👑🦁",
+          "answer": "The Lion King",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 7,
+          "emoji": "🚢🧊💔",
+          "answer": "Titanic",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 8,
+          "emoji": "🦇🌃🃏",
+          "answer": "The Dark Knight",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 9,
+          "emoji": "🕷️🧑‍🎓🏙️",
+          "answer": "Spider-Man",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 10,
+          "emoji": "🦖🏝️",
+          "answer": "Jurassic Park",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 11,
+          "emoji": "🧙‍♂️⚡🪄",
+          "answer": "Harry Potter",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 12,
+          "emoji": "💍🌋🧙",
+          "answer": "The Lord of the Rings",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 13,
+          "emoji": "🚗💨🔥",
+          "answer": "Fast & Furious",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 14,
+          "emoji": "🤖🚀🌌",
+          "answer": "Transformers",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 15,
+          "emoji": "🐼🥋",
+          "answer": "Kung Fu Panda",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 16,
+          "emoji": "🧊👸❄️",
+          "answer": "Frozen",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 17,
+          "emoji": "🦈🌊",
+          "answer": "Jaws",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 18,
+          "emoji": "👻🚫",
+          "answer": "Ghostbusters",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 19,
+          "emoji": "🧑‍🚀🌌⏳",
+          "answer": "Interstellar",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 20,
+          "emoji": "🧸🤠",
+          "answer": "Toy Story",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 21,
+          "emoji": "👨‍🚀🌕",
+          "answer": "Mission: Impossible",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 22,
+          "emoji": "🦸‍♂️🛡️🇺🇸",
+          "answer": "Captain America",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 23,
+          "emoji": "💊🕶️💻",
+          "answer": "The Matrix",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 24,
+          "emoji": "🏴‍☠️⚓🌊",
+          "answer": "Pirates of the Caribbean",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Hollywood"
+        },
+        {
+          "id": 25,
+          "emoji": "👨‍👩‍👧‍👦🏠",
+          "answer": "Hum Aapke Hain Koun..!",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Bollywood"
+        },
+        {
+          "id": 26,
+          "emoji": "🏃‍♂️💨🏆",
+          "answer": "Bhaag Milkha Bhaag",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Bollywood"
+        },
+        {
+          "id": 27,
+          "emoji": "👨‍🚀🇮🇳🚀",
+          "answer": "Mission Mangal",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Bollywood"
+        },
+        {
+          "id": 28,
+          "emoji": "👨‍👩‍👧‍👦🎭❤️",
+          "answer": "Kabhi Khushi Kabhie Gham",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Bollywood"
+        },
+        {
+          "id": 29,
+          "emoji": "👻🏚️😂",
+          "answer": "Bhool Bhulaiyaa",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Bollywood"
+        },
+        {
+          "id": 30,
+          "emoji": "🏏❤️👨‍👩‍👦",
+          "answer": "Jersey",
+          "difficulty": "easy",
+          "points": 10,
+          "industry": "Bollywood"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "name": "Food & Drinks",
+      "questions": [
+        {
+          "id": 1,
+          "emoji": "🍕🧀",
+          "answer": "Cheese Pizza",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 2,
+          "emoji": "🍔🍟",
+          "answer": "Burger and Fries",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 3,
+          "emoji": "🍜🥢",
+          "answer": "Noodles",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 4,
+          "emoji": "🌮🌶️",
+          "answer": "Spicy Tacos",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 5,
+          "emoji": "🍦🍫",
+          "answer": "Chocolate Ice Cream",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 6,
+          "emoji": "🍩☕",
+          "answer": "Donuts and Coffee",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 7,
+          "emoji": "🍿🎬",
+          "answer": "Movie Popcorn",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 8,
+          "emoji": "🥞🍯",
+          "answer": "Pancakes with Honey",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 9,
+          "emoji": "🍓🍰",
+          "answer": "Strawberry Cake",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 10,
+          "emoji": "🥪🥬",
+          "answer": "Veg Sandwich",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 11,
+          "emoji": "🍗🔥",
+          "answer": "Grilled Chicken",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 12,
+          "emoji": "🍚🍛",
+          "answer": "Rice and Curry",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 13,
+          "emoji": "🥭🥤",
+          "answer": "Mango Shake",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 14,
+          "emoji": "🍋🥤🧊",
+          "answer": "Lemonade",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 15,
+          "emoji": "🍫🥛",
+          "answer": "Chocolate Milk",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 16,
+          "emoji": "🥥🌴🥤",
+          "answer": "Coconut Water",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 17,
+          "emoji": "🍉☀️",
+          "answer": "Watermelon",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 18,
+          "emoji": "🥗🥒🍅",
+          "answer": "Vegetable Salad",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 19,
+          "emoji": "🧀🍞",
+          "answer": "Cheese Sandwich",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 20,
+          "emoji": "🍟🧂",
+          "answer": "French Fries",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 21,
+          "emoji": "🍳🥓",
+          "answer": "Breakfast",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 22,
+          "emoji": "🥑🍞",
+          "answer": "Avocado Toast",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 23,
+          "emoji": "🍪🥛",
+          "answer": "Cookies and Milk",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 24,
+          "emoji": "🍯🐝",
+          "answer": "Honey",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 25,
+          "emoji": "🌽🧈",
+          "answer": "Butter Corn",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 26,
+          "emoji": "🍜🔥",
+          "answer": "Spicy Ramen",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 27,
+          "emoji": "🥟🥢",
+          "answer": "Momos",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 28,
+          "emoji": "🍮🍮",
+          "answer": "Caramel Pudding",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 29,
+          "emoji": "🍓🍌🥤",
+          "answer": "Fruit Smoothie",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 30,
+          "emoji": "🫓🧈",
+          "answer": "Butter Naan",
+          "difficulty": "easy",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "animals",
+      "name": "Animals & Nature",
+      "questions": [
+        {
+          "id": 1,
+          "emoji": "🦁👑",
+          "answer": "King of the Jungle",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 2,
+          "emoji": "🐘🌳",
+          "answer": "Elephant",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 3,
+          "emoji": "🐒🍌",
+          "answer": "Monkey",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 4,
+          "emoji": "🐼🎋",
+          "answer": "Panda",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 5,
+          "emoji": "🦒🌿",
+          "answer": "Giraffe",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 6,
+          "emoji": "🐧❄️",
+          "answer": "Penguin",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 7,
+          "emoji": "🦈🌊",
+          "answer": "Shark",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 8,
+          "emoji": "🐬🌊",
+          "answer": "Dolphin",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 9,
+          "emoji": "🦋🌸",
+          "answer": "Butterfly",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 10,
+          "emoji": "🐝🌼",
+          "answer": "Honeybee",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 11,
+          "emoji": "🐢🐚",
+          "answer": "Turtle",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 12,
+          "emoji": "🦊🌲",
+          "answer": "Fox",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 13,
+          "emoji": "🐺🌕",
+          "answer": "Wolf",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 14,
+          "emoji": "🦉🌙",
+          "answer": "Owl",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 15,
+          "emoji": "🐍🌿",
+          "answer": "Snake",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 16,
+          "emoji": "🦓🌾",
+          "answer": "Zebra",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 17,
+          "emoji": "🦘🇦🇺",
+          "answer": "Kangaroo",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 18,
+          "emoji": "🐪🏜️",
+          "answer": "Camel",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 19,
+          "emoji": "🐸🌧️",
+          "answer": "Frog",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 20,
+          "emoji": "🐱🐟",
+          "answer": "Cat",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 21,
+          "emoji": "🐶🦴",
+          "answer": "Dog",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 22,
+          "emoji": "🦅☁️",
+          "answer": "Eagle",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 23,
+          "emoji": "🐻🍯",
+          "answer": "Bear",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 24,
+          "emoji": "🦌🌲",
+          "answer": "Deer",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 25,
+          "emoji": "🌈🌧️",
+          "answer": "Rainbow",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 26,
+          "emoji": "🌋🔥",
+          "answer": "Volcano",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 27,
+          "emoji": "🌊🏝️",
+          "answer": "Island",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 28,
+          "emoji": "❄️⛄",
+          "answer": "Snowman",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 29,
+          "emoji": "🌻☀️",
+          "answer": "Sunflower",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 30,
+          "emoji": "🌳🌲🌳",
+          "answer": "Forest",
+          "difficulty": "easy",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "name": "Cricket",
+      "questions": [
+        {
+          "id": 1,
+          "emoji": "🦆🥚",
+          "answer": "Duck",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 2,
+          "emoji": "🎩🎩",
+          "answer": "Double century",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 3,
+          "emoji": "🏏💥",
+          "answer": "Power shot",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 4,
+          "emoji": "🧢🏃‍♂️",
+          "answer": "Captain",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 5,
+          "emoji": "🔥⚾",
+          "answer": "Yorker",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 6,
+          "emoji": "🧤🧱",
+          "answer": "Wicketkeeper",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 7,
+          "emoji": "🏃‍♂️💨",
+          "answer": "Quick single",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 8,
+          "emoji": "🚁🏏",
+          "answer": "Helicopter shot",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 9,
+          "emoji": "🦵🏏",
+          "answer": "Leg glance",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 10,
+          "emoji": "🧢🧢🏏",
+          "answer": "Opening pair",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 11,
+          "emoji": "👑🏏",
+          "answer": "Virat Kohli",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 12,
+          "emoji": "🐐🇮🇳",
+          "answer": "MS Dhoni",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 13,
+          "emoji": "🧱🇮🇳",
+          "answer": "Rahul Dravid",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 14,
+          "emoji": "🦁🇮🇳",
+          "answer": "Rohit Sharma",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 15,
+          "emoji": "🎯🇮🇳",
+          "answer": "Jasprit Bumrah",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 16,
+          "emoji": "⚡🇯🇲",
+          "answer": "Chris Gayle",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 17,
+          "emoji": "🐐🇵🇰",
+          "answer": "Babar Azam",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 18,
+          "emoji": "🏎️🇦🇺",
+          "answer": "Glenn Maxwell",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 19,
+          "emoji": "🧔🏻‍♂️🏏🇮🇳",
+          "answer": "Shikhar Dhawan",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 20,
+          "emoji": "💪🏏🇮🇳",
+          "answer": "Hardik Pandya",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 21,
+          "emoji": "🐐🇱🇰",
+          "answer": "Muttiah Muralitharan",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 22,
+          "emoji": "🦅🇿🇦",
+          "answer": "AB de Villiers",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 23,
+          "emoji": "🧊🇮🇳",
+          "answer": "Rahul Tewatia",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 24,
+          "emoji": "🎂🏏🇮🇳",
+          "answer": "Sachin Tendulkar",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 25,
+          "emoji": "🐍🏏🇦🇺",
+          "answer": "Shane Warne",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 26,
+          "emoji": "🏆🇮🇳🏏",
+          "answer": "IPL",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 27,
+          "emoji": "💙🦁🏏",
+          "answer": "Mumbai Indians",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 28,
+          "emoji": "💛🦁🏏",
+          "answer": "Chennai Super Kings",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 29,
+          "emoji": "❤️👑🏏",
+          "answer": "Royal Challengers Bengaluru",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 30,
+          "emoji": "💜💛🏏",
+          "answer": "Kolkata Knight Riders",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 31,
+          "emoji": "🌍🏆🏏",
+          "answer": "World Cup",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 32,
+          "emoji": "🏏🌎🏆",
+          "answer": "ODI World Cup",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 33,
+          "emoji": "⚡🏏🇮🇳",
+          "answer": "Indian Premier League",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 34,
+          "emoji": "🏆2️⃣0️⃣",
+          "answer": "T20 World Cup",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 35,
+          "emoji": "🏏🇮🇳🆚🇵🇰",
+          "answer": "India vs Pakistan",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 36,
+          "emoji": "🏏🌙",
+          "answer": "Night cricket",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 37,
+          "emoji": "💯🏏",
+          "answer": "Century",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 38,
+          "emoji": "6️⃣🏏🚀",
+          "answer": "Six",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 39,
+          "emoji": "4️⃣🏏",
+          "answer": "Four",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 40,
+          "emoji": "🎯🥅🏏",
+          "answer": "Wicket",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 41,
+          "emoji": "🏏🔔",
+          "answer": "Stumps",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 42,
+          "emoji": "🧤🤲🏏",
+          "answer": "Catch",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 43,
+          "emoji": "🏃‍♂️🔄🏏",
+          "answer": "Run out",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 44,
+          "emoji": "🏏🌧️",
+          "answer": "Rain interruption",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 45,
+          "emoji": "🦆🚶‍♂️",
+          "answer": "Golden duck",
+          "difficulty": "easy",
+          "points": 10
+        },
+        {
+          "id": 46,
+          "emoji": "🐐👑🏏",
+          "answer": "King Kohli",
+          "difficulty": "hard",
+          "points": 10
+        },
+        {
+          "id": 47,
+          "emoji": "🚁👑🏏",
+          "answer": "Dhoni's helicopter shot",
+          "difficulty": "hard",
+          "points": 10
+        },
+        {
+          "id": 48,
+          "emoji": "🧊🧠🏏",
+          "answer": "Cool-headed captain",
+          "difficulty": "hard",
+          "points": 10
+        },
+        {
+          "id": 49,
+          "emoji": "🦁🔥🏏",
+          "answer": "Aggressive batting",
+          "difficulty": "hard",
+          "points": 10
+        },
+        {
+          "id": 50,
+          "emoji": "🏏🎭🌟",
+          "answer": "Cricket superstar",
+          "difficulty": "hard",
+          "points": 10
+        }
+      ]
+    }
+  ]
+}
