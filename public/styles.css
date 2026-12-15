@@ -148,6 +148,36 @@ body {
   gap: 20px;
 }
 
+.scoring-card {
+  margin-top: 20px;
+}
+
+.scoring-rules {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px 16px;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.scoring-rules li {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.scoring-rules strong {
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
 .field {
   display: flex;
   flex-direction: column;

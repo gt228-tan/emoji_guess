@@ -45,7 +45,6 @@ const els = {
   btnIngameBackLobby: document.getElementById('btn-ingame-back-lobby'),
   clueCategory: document.getElementById('clue-category'),
   clueIndustry: document.getElementById('clue-industry'),
-  cluePoints: document.getElementById('clue-points'),
   clueEmoji: document.getElementById('clue-emoji'),
   answerForm: document.getElementById('answer-form'),
   answerInput: document.getElementById('answer-input'),
@@ -259,7 +258,6 @@ function renderRoundStart({ roundNumber, totalRounds, timeRemaining, question })
   } else {
     els.clueIndustry.classList.add('hidden');
   }
-  els.cluePoints.textContent = `+${question.points} pts`;
   els.btnIngameBackLobby.classList.toggle('hidden', !isHost());
   renderEmojiWithFlags(els.clueEmoji, question.emoji);
 
