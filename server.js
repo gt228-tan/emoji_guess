@@ -8,10 +8,18 @@ const SessionManager = require('./src/sessionManager');
 const emojiData = require('./data/emojiQuestions.json');
 
 const PORT = process.env.PORT || 3000;
+const allowedOrigins = process.env.FRONTEND_URL
+  ? process.env.FRONTEND_URL.split(',').map((s) => s.trim()).filter(Boolean)
+  : '*';
 
 const app = express();
 const server = http.createServer(app);
-const io = new Server(server);
+const io = new Server(server, {
+  cors: {
+    origin: allowedOrigins,
+    methods: ['GET', 'POST'],
+  },
+});
 
 const lobbyManager = new LobbyManager();
 const sessionManager = new SessionManager();
@@ -23,6 +31,19 @@ try {
 } catch (err) {
   if (err.code !== 'MODULE_NOT_FOUND') throw err;
 }
+
+app.use((req, res, next) => {
+  const origin = req.headers.origin;
+  if (allowedOrigins === '*') {
+    res.setHeader('Access-Control-Allow-Origin', '*');
+  } else if (origin && allowedOrigins.includes(origin)) {
+    res.setHeader('Access-Control-Allow-Origin', origin);
+  }
+  res.setHeader('Access-Control-Allow-Methods', 'GET,POST,OPTIONS');
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+  if (req.method === 'OPTIONS') return res.sendStatus(204);
+  next();
+});
 
 app.use(express.static(path.join(__dirname, 'public')));
 

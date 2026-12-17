@@ -1,4 +1,5 @@
-const socket = io();
+const BACKEND_URL = ((window.APP_CONFIG && window.APP_CONFIG.BACKEND_URL) || '').replace(/\/+$/, '');
+const socket = BACKEND_URL ? io(BACKEND_URL) : io();
 
 const state = {
   myId: null,
@@ -98,7 +99,7 @@ function getTeamForPlayer(teams, playerId) {
 
 async function loadCategories() {
   try {
-    const res = await fetch('/api/categories');
+    const res = await fetch(`${BACKEND_URL}/api/categories`);
     const data = await res.json();
     for (const cat of data.categories || []) {
       const opt = document.createElement('option');
